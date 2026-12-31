@@ -1,5 +1,154 @@
 #EXTM3U url-tvg="http://s.topiptv.ink/download/topiptv.xml.gz, https://kinostream4-asil-tv2.hf.space/epg.xml, https://itvuz-live.hf.space/epg.xml, https://kinostream4-asil-tv.hf.space/epg.xml" cache=1000 deinterlace=1 aspect-ratio=16:9 x-tvg-url="http://s.topiptv.ink/download/jtv.zip"
 #EXTM3U
+
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://i.postimg.cc/RFPSr190/IMG-20261115-140057-646.jpg",My5 Uzbekistan HD
+https://st.my5.media/hls/fullhd/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4532.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/42/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",O'zbekiston 24
+https://str1.tvcom.uz/42/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4526.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/25/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Yoshlar
+https://str1.tvcom.uz/25/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_777.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/143/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Dasturxon TV
+https://str1.tvcom.uz/143/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4710.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/188/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",BiZ TV
+https://str1.tvcom.uz/188/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/hayottv/hayottv1.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/256/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Hayot TV
+https://str1.tvcom.uz/256/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/cinemedia.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/257/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Cinemedia
+https://str1.tvcom.uz/257/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/ITVC.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/242/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",ITV Cinema
+https://str1.tvcom.uz/242/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4940.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/35/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Mahalla
+https://str1.tvcom.uz/35/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4938.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/24/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",O'zbekiston
+https://str1.tvcom.uz/24/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4581.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/144/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Nurafshon TV
+https://str1.tvcom.uz/144/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4933.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/78/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",LUX TV
+https://str1.tvcom.uz/78/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4349.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/171/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",S-Ikbol
+https://str1.tvcom.uz/171/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_43.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/146/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Ruxsor TV
+https://str1.tvcom.uz/146/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_423.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/26/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Toshkent
+https://str1.tvcom.uz/26/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_425.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/119/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",TARAQQIYOT
+https://str1.tvcom.uz/119/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_786.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/208/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Vodiy TV
+https://str1.tvcom.uz/208/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_49.jpg" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/145/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",RENESSANS TV
+https://str1.tvcom.uz/145/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_420.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/37/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Uzreport
+https://str1.tvcom.uz/37/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_737.jpg" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/207/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Gold UZ TV
+https://str1.tvcom.uz/207/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_827.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/233/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",MAKON TV
+https://str1.tvcom.uz/233/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/QIZIQTV_big1.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/243/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Qiziq tv
+https://str1.tvcom.uz/243/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/RETRO_big1.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/244/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Retro
+https://str1.tvcom.uz/244/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_767.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/189/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Muloqot TV
+https://str1.tvcom.uz/189/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_168.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/194/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",FARGONA MTRK
+https://str1.tvcom.uz/194/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_165.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/197/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",XORAZM MTRK
+https://str1.tvcom.uz/197/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_169.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/196/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",SURXONDARYO MTRK
+https://str1.tvcom.uz/196/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_162.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/200/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",QARAQALPAQSTAN MTRK
+https://str1.tvcom.uz/200/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_161.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/201/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",SAMARQAND MTRK
+https://str1.tvcom.uz/201/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_163.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/199/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",NAMANGAN MTRK
+https://str1.tvcom.uz/199/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_160.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/193/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",ANDIJON MTRK
+https://str1.tvcom.uz/193/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_167.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/191/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",NAVOIY MTRK
+https://str1.tvcom.uz/191/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_166.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/195/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",QASHQADARYO MTRK
+https://str1.tvcom.uz/195/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_159.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/192/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",SIRDARYO MTRK
+https://str1.tvcom.uz/192/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_164.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/198/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",JIZZAX MTRK
+https://str1.tvcom.uz/198/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_158.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/190/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",BUXORO MTRK
+https://str1.tvcom.uz/190/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_765.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/221/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",8-TV Xorazm
+https://str1.tvcom.uz/221/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_826.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/232/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Jizzax TV
+https://str1.tvcom.uz/232/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/denov.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/245/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Denov TV
+https://str1.tvcom.uz/245/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_778.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/223/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Amudaryo TV
+https://str1.tvcom.uz/223/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_779.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/224/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Nasaf TV
+https://str1.tvcom.uz/224/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_777_2.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/222/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Ellikqala TV
+https://str1.tvcom.uz/222/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_823.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/231/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",TTV KINO
+https://str1.tvcom.uz/231/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://i.postimg.cc/DzqWpYGR/IMG-20261024-212303-915.jpg" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/259/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",ITV Kids 
+https://str1.tvcom.uz/259/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://i.postimg.cc/8kfNFYnD/IMG-20261104-174443-609.jpg" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/249/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07", Farovon Yurt 
+https://str1.tvcom.uz/249/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/icon/ZORTV.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/23/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",ZOR TV
+https://str1.tvcom.uz/23/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Futbol_tv.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/33/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",FUTBOL TV
+https://str1.tvcom.uz/33/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_40.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/27/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Sport
+https://str1.tvcom.uz/27/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4697.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/34/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Mening Yurtim
+https://str1.tvcom.uz/34/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4531.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/40/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Milliy TV
+https://str1.tvcom.uz/40/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/image_2024-07-19_10-36-33.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/7/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",MYDAYTV
+https://str1.tvcom.uz/7/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_419.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/38/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Sevimli
+https://str1.tvcom.uz/38/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4520.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/32/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Kinoteatr
+https://str1.tvcom.uz/32/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/tvfilm.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/999/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",TVCOM LIVE | KINO
+https://str1.tvcom.uz/999/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_774.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/212/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Biz Cinema
+https://str1.tvcom.uz/212/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4939.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/28/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Madaniyat va Marifat
+https://str1.tvcom.uz/28/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4937.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/29/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Dunyo Boylab
+https://str1.tvcom.uz/29/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_2549.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/83/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",O'zbekiston tarixi
+https://str1.tvcom.uz/83/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4517.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/140/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",AQLVOY
+https://str1.tvcom.uz/140/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4529.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/30/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Bolajon
+https://str1.tvcom.uz/30/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_772.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/216/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",mimi TV
+https://str1.tvcom.uz/216/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_773.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/215/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Shifo TV
+https://str1.tvcom.uz/215/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/tvclip.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/998/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",TVCOM LIVE | KLIPLAR
+https://str1.tvcom.uz/998/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_2539.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/39/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",FTV
+https://str1.tvcom.uz/39/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4527.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/31/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",NAVO
+https://str1.tvcom.uz/31/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_4578.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/139/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",MUZTV UZ
+https://str1.tvcom.uz/139/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_775.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/214/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",BiZ Music
+https://str1.tvcom.uz/214/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/ITVM.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/241/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",ITV Music
+https://str1.tvcom.uz/241/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_766.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/220/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",S-Music
+https://str1.tvcom.uz/220/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_789.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/229/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",TTV Musiqa
+https://str1.tvcom.uz/229/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Frame_822.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/230/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",TTV
+https://str1.tvcom.uz/230/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/Group_8924.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/235/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",NTV
+https://str1.tvcom.uz/235/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="*ZunoTV* Group" tvg-logo="https://mw.tvcom.uz/logo/istiqlol-tv2.png" catchup="default" catchup-days="15" catchup-source="https://str1.tvcom.uz/236/tracks-v1a1/timeshift_rel-${offset}.m3u8?endless=1&token=a47f68a410519c236aa2d97aa2563f07",Istiqlol TV
+https://str1.tvcom.uz/236/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+
+
 #EXTINF:-1 group-title="Федеральные",Первый канал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-referrer=http://176.118.130.26:88/stalker_portal/c/index.html
